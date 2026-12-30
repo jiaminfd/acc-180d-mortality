@@ -1,0 +1,14 @@
+# Prevent accidental commit of SEER individual-level data or model objects
+*.csv
+!parameters.csv
+*.rds
+*.RData
+*.rda
+*.sl
+*.txt
+*.zip
+.Rhistory
+.Rproj.user/
+*.Rproj
+.DS_Store
+Thumbs.db
